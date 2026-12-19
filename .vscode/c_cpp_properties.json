@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "Windows",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/out",
+                "${workspaceFolder}/vendor/libunistring-1.0/lib",
+                "/opt/homebrew/opt/libunistring/include",
+                "${workspaceFolder}/vendor/pcre2-10.40/src",
+                "/opt/homebrew/opt/pcre2/include",
+                "${workspaceFolder}/vendor/cmocka-1.1.0/include",
+                "/opt/homebrew/opt/cmocka/include",
+                "C:/MinGW/include/ncurses",
+                "/opt/homebrew/opt/ncurses/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/msys64/ucrt64/bin/gcc.exe",
+            "cStandard": "c99",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
