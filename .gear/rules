@@ -1,0 +1,2 @@
+tar: v@version@:. name=@name@-@version@
+spec: boxes.spec

@@ -1,0 +1,6 @@
+object 48a06c65c7b95f910a81c56d1b3dd1aff6af28ca
+type commit
+tag v2.3.2
+tagger Amir Dzhakishev <dzhakishev@altlinux.org> 1797713832 +0300
+
+boxes 2.3.2
